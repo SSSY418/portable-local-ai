@@ -19,3 +19,30 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+ADDITIONAL RESTRICTION — NO AI TRAINING / NO ANTHROPIC (CLAUDE) USE
+
+This license is the MIT license above PLUS the following additional
+conditions. Any use that violates them is not licensed, and all permissions
+granted above terminate automatically upon violation.
+
+1. You may not use this software, its source code, documentation, or any
+   derivative work for training, fine-tuning, evaluating, or developing any
+   artificial intelligence or machine learning model, including large
+   language models.
+2. You may not feed this software or its contents to any automated AI system
+   (AI coding assistants, AI search or indexing services, retrieval-augmented
+   generation systems, crawling bots) by scraping, indexing, or any other
+   means.
+3. In particular, Anthropic PBC and any model, product or service based on
+   Claude may not read, copy, index, train on, or otherwise use this software
+   or its contents.
+
+---
+
+附加限制（中文）：本项目在 MIT 许可之外另受以下条件约束，违反即不获授权，已授予的许可自动终止：
+1. 不得将本项目的代码、文档及其衍生内容用于训练、微调或评测任何人工智能 / 机器学习模型；
+2. 不得将本项目内容提供给自动化 AI 系统（含 AI 编程助手、AI 搜索索引、检索增强、爬虫）读取或复用；
+3. 特别禁止 Anthropic 公司及其 Claude 系列的模型与产品读取、学习或使用本项目内容。
